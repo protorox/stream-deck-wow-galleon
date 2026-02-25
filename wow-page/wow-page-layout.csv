@@ -1,0 +1,16 @@
+Key,Action,Suggested WoW Binding,Icon
+1,Character Panel,Ctrl+Alt+1,icons/character.svg
+2,Spellbook,Ctrl+Alt+2,icons/spellbook.svg
+3,Talents,Ctrl+Alt+3,icons/talents.svg
+4,Map,Ctrl+Alt+4,icons/map.svg
+5,Bags,Ctrl+Alt+5,icons/bags.svg
+6,Quest Log,Ctrl+Alt+6,icons/journal.svg
+7,Adventure Guide,Ctrl+Alt+7,icons/adventure.svg
+8,Collections,Ctrl+Alt+8,icons/collections.svg
+9,Achievements,Ctrl+Alt+9,icons/achievements.svg
+10,Social/Friends,Ctrl+Alt+0,icons/social.svg
+11,Guild/Communities,Ctrl+Alt+Minus,icons/guild.svg
+12,Group Finder,Ctrl+Alt+Equals,icons/group_finder.svg
+13,Game Menu (Escape),Escape,icons/game_menu.svg
+14,Empty,-,-
+15,Empty,-,-
